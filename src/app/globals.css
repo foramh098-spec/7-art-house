@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    background-color: #fdf4ea;
+    color: #1a1614;
+  }
+}
+
+@layer utilities {
+  .clay-blob-1 {
+    border-radius: 58% 42% 62% 38% / 44% 56% 44% 56%;
+  }
+
+  .clay-blob-2 {
+    border-radius: 42% 58% 38% 62% / 55% 42% 58% 45%;
+  }
+
+  .clay-card-shadow {
+    box-shadow:
+      0 14px 36px -10px rgba(26, 22, 20, 0.08),
+      0 4px 12px -4px rgba(152, 87, 59, 0.06);
+  }
+
+  .clay-button-shadow {
+    box-shadow: 0 6px 0 rgba(26, 22, 20, 0.14);
+  }
+
+  .clay-button-shadow:active {
+    box-shadow: 0 2px 0 rgba(26, 22, 20, 0.14);
+    transform: translateY(3px);
+  }
+
+  .ig-gradient {
+    background: linear-gradient(90deg, #f05a28 0%, #d82b7d 55%, #7b35b2 100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

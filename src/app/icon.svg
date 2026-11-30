@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Warm ivory background matching 7 Art House card -->
+  <rect width="64" height="64" rx="16" fill="#FDF4EA" />
+  <!-- Soft blush peach top-right corner accent -->
+  <path d="M38 0H48C56.8366 0 64 7.16344 64 16V26C52 24 41 14 38 0Z" fill="#F6D7C7" />
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#FDDAB9" stroke-width="2" />
+
+  <!-- Bold serif-style "7" on the left -->
+  <path
+    d="M11 20.5C11 18.2 12.2 16.5 14.8 16.5H27.8L18.4 49.5H13.4L22.2 21H14.5C13.3 21 12.4 22.2 12 23.8H10.5L11 20.5Z"
+    fill="#1A1614"
+  />
+
+  <!-- Artist palette -->
+  <ellipse
+    cx="41"
+    cy="34"
+    rx="15"
+    ry="12"
+    transform="rotate(-10 41 34)"
+    fill="#FFFBF6"
+    stroke="#1A1614"
+    stroke-width="2.4"
+  />
+  <!-- 4 signature palette dots -->
+  <circle cx="32.5" cy="36.5" r="2.7" fill="#98573B" />
+  <circle cx="33.5" cy="29" r="2.6" fill="#E8A432" />
+  <circle cx="40" cy="25.5" r="2.7" fill="#EB7124" />
+  <circle cx="47.5" cy="26.5" r="2.7" fill="#EF4322" />
+
+  <!-- Thumbhole -->
+  <circle cx="47.5" cy="37" r="2.9" fill="#FDF4EA" stroke="#1A1614" stroke-width="1.8" />
+
+  <!-- Diagonal paintbrush -->
+  <path d="M38 48L55 23" stroke="#1A1614" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M54 24C55.6 20.5 58 18 60.5 16.8C60 20 58.3 22.8 55.8 24.8C55 25.3 53.6 24.8 54 24Z" fill="#1A1614" />
+</svg>
